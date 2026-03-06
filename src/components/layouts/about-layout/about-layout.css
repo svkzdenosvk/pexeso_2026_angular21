@@ -1,0 +1,22 @@
+
+.about-layout-container {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  min-height: 70vh; /* always fill viewport height so sidebar is tall */
+}
+
+.about-sidebar {
+  width: 30%;
+  /* height: 100%; */
+  display: flex;
+
+  justify-content: center; /* center nav horizontally */
+  align-items: center; /* center nav vertically */
+}
+
+.about-content {
+  width: 70%;
+  /* width: 70vw;  */
+  /* height: 100%; */
+}

@@ -1,0 +1,26 @@
+nav {
+  width: 30vw;
+  height: 100%; /* take full sidebar height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical centering inside sidebar */
+  align-items: center;
+  box-sizing: border-box;
+}
+
+a {
+  box-sizing: border-box; /* include padding in width */
+  padding: 20px;
+  margin-bottom: 15px;
+  font-size: 1.4rem; /* larger text */
+  text-decoration: none;
+  color: black;
+  background-color: rgb(128, 128, 128);
+  width: 100%;
+  text-align: center; /* center text inside link */
+}
+
+a:hover {
+  color: goldenrod;
+  background-color: rgb(105, 105, 105);
+}

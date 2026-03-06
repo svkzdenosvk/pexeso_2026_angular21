@@ -1,0 +1,22 @@
+nav {
+  display: flex;
+  width: 100%;
+  background-color: rgb(128, 128, 128);
+  /* leave room at top for login/i18n buttons */
+  margin-top: 10%;
+}
+
+a {
+  flex: 1;
+  text-align: center;
+  padding: 20px 10px; /* bigger tappable area */
+  font-size: 1.5rem; /* larger links */
+  text-decoration: none;
+  color: black;
+  background-color: rgb(128, 128, 128);
+}
+
+a:hover {
+  color: goldenrod;
+  background-color: rgb(105, 105, 105);
+}
