@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrl: './images.css',
 })
 export class Images {
-
+  title = 'Obrázky';
 }

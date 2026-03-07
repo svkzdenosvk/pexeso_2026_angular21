@@ -8,6 +8,7 @@ import { ActivatedRoute } from '@angular/router';
   styleUrl: './single-img.css',
 })
 export class SingleImg {
+  title = 'Detail obrázka';
   name: string | null = null;
 
   constructor(private route: ActivatedRoute) {

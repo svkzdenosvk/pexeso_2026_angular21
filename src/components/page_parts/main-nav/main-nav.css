@@ -11,8 +11,9 @@ a {
   text-align: center;
   padding: 20px 10px; /* bigger tappable area */
   font-size: 1.5rem; /* larger links */
+  font-weight:bold;
   text-decoration: none;
-  color: black;
+  color: white;
   background-color: rgb(128, 128, 128);
 }
 

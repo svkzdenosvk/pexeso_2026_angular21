@@ -1,0 +1,7 @@
+h1 {
+  font-weight: bold;
+  font-size: calc(2rem + 5vw);
+  font-family: '"Times New Roman", serif';
+  text-align: center;
+  margin: 0;
+}

@@ -17,10 +17,10 @@ export const routes: Routes = [
         path: 'about-game',
         component: AboutLayout,
         children: [
-          { path: '', component: AboutGame },
-          { path: 'rules', component: Rules },
-          { path: 'images', component: Images },
-          { path: 'images/:name', component: SingleImg }
+          { path: '', component: AboutGame, data: { title: 'O hre' } },
+          { path: 'rules', component: Rules, data: { title: 'Pravidlá' } },
+          { path: 'images', component: Images, data: { title: 'Obrázky' } },
+          { path: 'images/:name', component: SingleImg, data: { title: 'Detail obrázka' } }
         ]
       }
     ]

@@ -3,6 +3,9 @@
     <app-about-nav></app-about-nav>
   </div>
   <div class="about-content">
-    <router-outlet></router-outlet>
+    <div class="about-center">
+      <h2>{{ pageTitle() }}</h2>
+      <router-outlet (activate)="onActivate($event)"></router-outlet>
+    </div>
   </div>
 </div>

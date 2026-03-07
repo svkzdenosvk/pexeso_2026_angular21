@@ -13,8 +13,9 @@ a {
   padding: 20px;
   margin-bottom: 15px;
   font-size: 1.4rem; /* larger text */
+  font-weight: bold;
   text-decoration: none;
-  color: black;
+  color: white;
   background-color: rgb(128, 128, 128);
   width: 100%;
   text-align: center; /* center text inside link */

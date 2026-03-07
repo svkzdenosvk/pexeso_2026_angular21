@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrl: './rules.css',
 })
 export class Rules {
-
+  title = 'Pravidlá';
 }
