@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrl: './about-game.css',
 })
 export class AboutGame {
-  title = 'O hre';
+  title = 'O hre pexeso';
 }

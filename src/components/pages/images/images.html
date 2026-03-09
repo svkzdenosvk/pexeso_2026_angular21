@@ -1,1 +1,9 @@
-<p>images works!</p>
+<div class="images-page">
+  <div class="images-list">
+    <ng-container *ngFor="let name of imgNames">
+      <a [routerLink]="['/about-game/images', name]" class="image-link">
+        <img [src]="'/pictures/pexeso/' + name + '.jpg'" alt="{{ name }}" />
+      </a>
+    </ng-container>
+  </div>
+</div>

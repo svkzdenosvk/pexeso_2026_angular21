@@ -1,1 +1,9 @@
-<p>single-img works! Name: {{ name }}</p>
+<div class="single-img-page">
+  <h2>{{ title }}</h2>
+  <div *ngIf="name">
+    <img [src]="'/pictures/pexeso/' + name + '.jpg'" alt="{{ name }}" />
+  </div>
+  <div *ngIf="!name">
+    <p>Žiadny obrázok nebol zadaný</p>
+  </div>
+</div>
