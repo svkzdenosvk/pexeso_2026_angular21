@@ -1,9 +1,13 @@
 <div class="single-img-page">
-  <h2>{{ title }}</h2>
-  <div *ngIf="name">
+  <h3 *ngIf="!error">{{ displayName | titlecase }}</h3>
+
+  <div *ngIf="error">
+    <p>Obrázok neexistuje!</p>
+  </div>
+
+  <div *ngIf="!error && name">
     <img [src]="'/pictures/pexeso/' + name + '.jpg'" alt="{{ name }}" />
   </div>
-  <div *ngIf="!name">
-    <p>Žiadny obrázok nebol zadaný</p>
-  </div>
+
+  <a [routerLink]="['/about-game/images']" class="pulsate-btn">Späť na stránku obrázkov</a>
 </div>

@@ -2,8 +2,46 @@
   text-align: center;
 }
 
+h3, p{
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
 .single-img-page img {
   max-width: 100%;
   height: auto;
-  margin-top: 1rem;
+}
+
+/* pulsating button animation */
+@keyframes pulseShadow {
+  0% {
+    box-shadow: 0 2px 0px white;
+  }
+  50% {
+    box-shadow: 0 6px 10px goldenrod;
+  }
+  100% {
+    box-shadow: 0 2px 0px white;
+  }
+}
+
+.pulsate-btn {
+  display: block;
+  mx: auto; /* not valid in CSS, adjust */
+  text-align: center;
+  text-decoration: none;
+  width: 50%;
+  border: none;
+  background: transparent;
+  color: black;
+  margin: 10px auto;
+  font-weight: bold;
+  padding: 10px 25px;
+  border-radius: 25px;
+  animation: pulseShadow 1.5s infinite ease-in-out;
+}
+.pulsate-btn:hover {
+  color: goldenrod;
+  transition: color 0.3s ease;
+  box-shadow: 0px 7px 10px grey;
 }
