@@ -1,0 +1,47 @@
+<form [formGroup]="settingsForm" (ngSubmit)="onSubmit()" class="settings-form">
+  <!-- Title -->
+  <h2>{{ title }}</h2>
+
+  <!-- Level selection -->
+  <fieldset class="form-group">
+    <legend>Úrovent
+    </legend>
+    <div class="radio-group">
+      <ng-container *ngFor="let lvl of levels">
+        <label class="radio-label">
+          <input
+            type="radio"
+            [value]="lvl.value"
+            formControlName="level"
+          />
+          {{ lvl.label }}
+        </label>
+      </ng-container>
+    </div>
+  </fieldset>
+
+  <!-- Image count selection -->
+  <fieldset class="form-group">
+    <legend>Počet obrázkov</legend>
+    <div class="radio-group">
+      <ng-container *ngFor="let cnt of imgCountValues">
+        <label class="radio-label">
+          <input
+            type="radio"
+            [value]="cnt"
+            formControlName="imageCount"
+          />
+          {{ cnt * 2 }}
+        </label>
+      </ng-container>
+    </div>
+  </fieldset>
+
+  <!-- Show error message if present -->
+  <div *ngIf="error" class="error-alert">
+    {{ error }}
+  </div>
+
+  <!-- Submit button -->
+  <button type="submit" class="submit-btn">Hraj</button>
+</form>

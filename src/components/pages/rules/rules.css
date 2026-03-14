@@ -1,0 +1,119 @@
+.rules-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-size: 20px;
+}
+
+.rules-content h2 {
+  margin: 0;
+  margin-bottom: 10px;
+}
+
+.rules-main {
+  width: 100%;
+
+  text-align: left;
+  /* padding: 2%; */
+}
+
+.rules-principle {
+  line-height: 150%;
+  margin-bottom: 10px;
+}
+
+.principle-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  line-height: 150%;
+  flex-wrap: wrap;
+}
+
+.principle-row p {
+  /* margin-right: 5%; */
+  margin: 0;
+  text-indent: 10%;
+  max-width: 40%;
+}
+
+.principle-row img {
+  width: 200px;
+  height: 130px;
+  margin-right: 2%;
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.rules-levels {
+  line-height: 150%;
+}
+
+.levels-list {
+  list-style-type: none;
+  padding-left: 2%;
+  margin: 0;
+}
+
+.levels-list li {
+  width: 90%;
+  position: relative;
+  padding-left: 1.5em;
+  margin-bottom: 0.4rem;
+}
+
+.levels-list li::before {
+  content: '✽\00a0\00a0\00a0\00a0';
+  position: absolute;
+  left: 0;
+}
+
+@media (max-width: 1339px) {
+  .rules-principle {
+    justify-content: space-evenly;
+  }
+}
+
+@media (max-width: 1105px) {
+  .rules-principle {
+    justify-content: flex-start;
+  }
+  .levels-list {
+    padding-left: 0%;
+  }
+  .rules-principle p {
+    max-width: 60%;
+    margin-right: 2%;
+  }
+}
+
+@media (max-width: 994px) {
+  .rules-principle p {
+    margin-right: 2%;
+    max-width: 60%;
+  }
+}
+
+@media (max-width: 902px) {
+  .rules-principle p {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 860px) {
+  .rules-principle p {
+    margin-right: 5%;
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 750px) {
+  .rules-principle p {
+    max-width: 40%;
+    margin-right: 3%;
+  }
+}
